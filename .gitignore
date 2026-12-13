@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+
+# Dihasilkan ulang oleh skrip
+model/*.pkl
+grafik/*.png
+
+# Data nyata penelitian: tanyakan dulu ke pembimbing
+dataset/data_nyata.csv
+
+# Rahasia
+secrets.h
+.env
